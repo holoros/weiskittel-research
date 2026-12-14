@@ -1,5 +1,37 @@
 [
  {
+  "src": "assets/auto/985e55bb74a8.jpg",
+  "date": "2026-12-13",
+  "caption": "Acacia koa individual-tree growth and yield data and prediction functions (Hawaii, 1949-2025).",
+  "url": "https://doi.org/10.5281/zenodo.25140949",
+  "label": "Data record",
+  "key": "zenodo/25140949/00_koa_graphical_abstract.png"
+ },
+ {
+  "src": "assets/auto/250da54807fa.jpg",
+  "date": "2026-12-12",
+  "caption": "Data and code: Carbon lost per disturbance is rising in western US forests as fire increases and its tie to stand density loosens.",
+  "url": "https://doi.org/10.5281/zenodo.24756359",
+  "label": "Data record",
+  "key": "zenodo/24756359/00_rd_disturbance_annual_risk_graphical_abstract.png"
+ },
+ {
+  "src": "assets/auto/2d6280b06066.jpg",
+  "date": "2026-12-08",
+  "caption": "Climate-driven site index surfaces for eastern North America, 1961-1990 and CGCM3 A2 projections (2030, 2060, 2090).",
+  "url": "https://doi.org/10.5281/zenodo.24987759",
+  "label": "Data record",
+  "key": "zenodo/24987759/00_EastSI_graphical_abstract.png"
+ },
+ {
+  "src": "assets/auto/f22f317ca6c3.jpg",
+  "date": "2026-12-08",
+  "caption": "Cross-fitted 30 m site productivity map for the Acadian region.",
+  "url": "https://doi.org/10.5281/zenodo.24972642",
+  "label": "Data record",
+  "key": "zenodo/24972642/00_site1_xfit_site_index_graphical_abstract.png"
+ },
+ {
   "src": "assets/img/map_rd.jpg",
   "date": "2026-12-04",
   "caption": "Forest relative density across the conterminous US, 2022; darker is denser. Preliminary, not yet peer reviewed.",

@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-14",
+ "checked": 425,
+ "broken": [
+  [
+   "https://doi.org/10.5558/tfc2018-037",
+   404
+  ],
+  [
+   "https://forest.umaine.edu/?p=1538",
+   404
+  ],
+  [
+   "https://forest.umaine.edu/?p=501",
+   404
+  ]
+ ],
+ "blocked_or_unverified": [
+  [
+   "https://downeast.com/land-wildlife/protecting-maine-forests-climate-change/",
+   403
+  ],
+  [
+   "https://scholar.google.com/citations?user=e7z1aLEAAAAJ",
+   403
+  ]
+ ]
+}
