@@ -52,7 +52,7 @@ def item(r):
     a = html.escape(', '.join(names))
     if len(names) > 10: a = html.escape(', '.join(names[:6])) + f' and {len(names)-6} others<span hidden>, ' + html.escape(', '.join(names[6:])) + '</span>'
     extra = (f" · cited {r['c']}" if r['c'] else '') + (' · correction published' if r['x'] else '')
-    return f'<li data-k="{r["k"]}" data-y="{r["y"]}" data-c="{r["c"]}">{t}<div class="m">{a+". " if a else ""}{m}{extra}</div></li>'
+    return f'<li data-p="{tags(r["a"])}" data-k="{r["k"]}" data-y="{r["y"]}" data-c="{r["c"]}">{t}<div class="m">{a+". " if a else ""}{m}{extra}</div></li>'
 exec(open('sections.py').read())
 page = open('template.html').read()
 for tag,block in BLOCKS.items(): page = page.replace('<!--%s-->'%tag, block)

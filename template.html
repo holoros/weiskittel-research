@@ -22,7 +22,7 @@ nav ul{list-style:none;margin:0 0 0 auto;padding:0;display:flex;gap:2px;overflow
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.btns a{color:#fff;text-decoration:none;font-weight:600;border:1.5px solid rgba(255,255,255,.75);padding:7px 14px;border-radius:3px;transition:background-color .22s var(--ease),color .22s var(--ease)}.btns a:hover{background:#fff;color:#082E58}.btns a:first-child{background:var(--red);border-color:var(--red)}
 .credit{font-size:.75rem;color:var(--mute);margin:8px 0 0}
 .stats{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
-.stats div{background:var(--card);padding:18px 10px;text-align:center}.stats b{display:block;font:700 2rem/1.1 SR,Georgia,serif;color:var(--head)}.stats span{font-size:.85rem;color:var(--mute)}
+.stats a{display:block;text-decoration:none;background:var(--card);padding:18px 10px;text-align:center}.stats a:hover{background:var(--bg)}.stats b{display:block;font:700 2rem/1.1 SR,Georgia,serif;color:var(--head)}.stats span{font-size:.85rem;color:var(--mute)}
 section{padding:56px 0}section.band{background:var(--band)}.sh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;border-bottom:3px solid var(--sky);padding-bottom:10px;margin-bottom:24px}.sh p{margin:0;color:var(--mute);max-width:42em}
 .g{display:grid;gap:18px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
 .card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}.card .b{padding:16px 18px 18px;flex:1}.card p{margin:8px 0 0;font-size:.95rem}.meta{font-size:.82rem;color:var(--mute)}
@@ -44,7 +44,7 @@ a.card{color:var(--ink);text-decoration:none;transition:transform .24s var(--eas
 .tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:8px 10px;text-align:center;vertical-align:middle}thead{border-top:2px solid var(--head);border-bottom:1px solid var(--head)}tbody{border-bottom:2px solid var(--head)}td:not(.t){white-space:nowrap}
 details{margin-top:12px}summary{cursor:pointer;font-weight:700;color:var(--link)}details li{margin-bottom:6px;font-size:.92rem;overflow-wrap:anywhere}
 .lang{display:flex;height:14px;margin:6px 0 10px;background:var(--line)}.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.85rem;margin-bottom:14px}.key i{display:inline-block;width:11px;height:11px;margin-right:5px}
-.card ul{margin:10px 0 0;padding-left:18px;font-size:.95rem}
+.ppl{list-style:none;padding:0!important;columns:2 220px}.ppl li{break-inside:avoid;padding:3px 0}.ppl button,#who button{font:inherit;font-size:.82rem;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:4px;padding:1px 7px;margin-left:6px;cursor:pointer}.act{display:flex;align-items:flex-end;gap:3px;height:96px;max-width:640px}.act i{flex:1;background:var(--green)}.actx{display:flex;justify-content:space-between;max-width:640px;font-size:.82rem;color:var(--mute)}.card ul{margin:10px 0 0;padding-left:18px;font-size:.95rem}
 footer{background:#082E58;color:#fff;padding:40px 0}footer a{color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}footer .nsf{height:64px}footer p{margin:0;font-size:.88rem;max-width:44em}
 @media (max-width:980px){.flow>.card:after{display:none}.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:700px){.g2,.g3,.g4{grid-template-columns:1fr}.g4.two{grid-template-columns:repeat(2,1fr);gap:10px}.two .b{padding:10px}.two h3{font-size:.95rem}.two .logo{height:104px}.two .logo img{max-height:80px}.two .page{padding:10px 10px 0}
@@ -80,8 +80,8 @@ footer{background:#082E58;color:#fff;padding:40px 0}footer a{color:#fff}footer .
 <p class="lede">How forests grow, what is changing, and what that means for the people who depend on them.</p>
 <p>Director, Center for Research on Sustainable Forests, University of Maine<br>Professor of Forest Biometrics and Modeling, Irving Chair of Forest Ecosystem Management<br>Director, Center for Advanced Forestry Systems · Maine Director, Northeastern States Research Cooperative</p>
 <div class="btns"><a href="https://scholar.google.com/citations?user=e7z1aLEAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0003-2534-4478">ORCID</a><a href="https://github.com/holoros">GitHub</a><a href="https://umaine.edu/directory/school-of-forest-resources-faculty-staff/">UMaine directory</a><a href="mailto:aaron.weiskittel@maine.edu">Email</a></div></div>
-<img class="portrait" src="https://crsf.umaine.edu/wp-content/uploads/sites/214/2016/12/Weiskittel.png" alt="Aaron Weiskittel" onerror="this.remove()"></div></header>
-<div class="stats"><div><b>{{cites}}</b><span>citations</span></div><div><b>{{h}}</b><span>h index</span></div><div><b>{{i10}}</b><span>i10 index</span></div><div><b>{{pub}}</b><span>articles and books</span></div><div><b>{{nz}}</b><span>Zenodo records</span></div><div><b>{{ng}}</b><span>public code repositories</span></div></div>
+<img class="portrait" src="assets/img/portrait.jpg" alt="Aaron Weiskittel" onerror="this.remove()"></div></header>
+<div class="stats"><a href="https://scholar.google.com/citations?user=e7z1aLEAAAAJ"><b>{{cites}}</b><span>citations</span></a><a href="https://scholar.google.com/citations?user=e7z1aLEAAAAJ"><b>{{h}}</b><span>h index</span></a><a href="https://scholar.google.com/citations?user=e7z1aLEAAAAJ"><b>{{i10}}</b><span>i10 index</span></a><a href="#publications"><b>{{pub}}</b><span>articles and books</span></a><a href="https://zenodo.org/search?q=creators.orcid%3A%220000-0003-2534-4478%22"><b>{{nz}}</b><span>Zenodo records</span></a><a href="#code"><b>{{ng}}</b><span>public code repositories</span></a></div>
 <main id="main">
 <section id="start" class="lps"><div class="w"><h2 class="sr">Go to</h2><!--LAUNCH--><!--RIBBON--></div></section>
 <section id="latest"><div class="w"><div class="sh"><h2>Latest graphs and maps</h2><p>Updated weekly. Select one to enlarge it.</p></div><!--SHOW--></div></section>
@@ -94,10 +94,10 @@ footer{background:#082E58;color:#fff;padding:40px 0}footer a{color:#fff}footer .
 
 <section id="research"><div class="w"><div class="sh"><h2>Research</h2><p>Forest growth and yield modeling, forest inventory, remote sensing, and the projection of forest dynamics under future conditions.</p></div>
 <div class="g g4 flow">
-<div class="card"><div class="ribbon">Measure</div><img class="cover" src="assets/img/tower.jpg" alt="Instrument tower above a forest canopy" loading="lazy"><div class="b"><h3>Forest inventory and monitoring</h3><p>US Forest Service FIA and research plot data, turned into estimates managers can use.</p></div></div>
-<div class="card"><div class="ribbon">Map</div><img class="cover" src="assets/img/map_rd.jpg" alt="Map of forest relative density across the conterminous United States, darker green is denser" loading="lazy"><div class="b"><h3>Remote sensing and mapping</h3><p>Lidar and satellite data that carry plot measurements to whole landscapes.<span class="meta" style="display:block;margin-top:6px">Pictured: relative density, 2022; darker is denser.</span></p></div></div>
-<div class="card"><div class="ribbon">Model</div><img class="cover" src="assets/img/interior.jpg" alt="Conifer stand interior" loading="lazy"><div class="b"><h3>Growth and yield modeling</h3><p>Equations and simulators that project how trees and stands grow, die and regenerate.</p></div></div>
-<div class="card"><div class="ribbon">Project</div><img class="cover" src="assets/img/working.jpg" alt="Aerial view of a managed forest landscape" loading="lazy"><div class="b"><h3>Future forest dynamics</h3><p>How climate, disturbance and management change what forests can supply.</p></div></div>
+<div class="card"><div class="ribbon">Measure</div><img class="cover" src="assets/img/tower.jpg" alt="Instrument tower above a forest canopy" loading="lazy"><div class="b"><h3><a href="https://doi.org/10.1186/s13021-025-00364-7">Forest inventory and monitoring</a></h3><p>US Forest Service FIA and research plot data, turned into estimates managers can use.</p></div></div>
+<div class="card"><div class="ribbon">Map</div><img class="cover" src="assets/img/map_rd.jpg" alt="Map of forest relative density across the conterminous United States, darker green is denser" loading="lazy"><div class="b"><h3><a href="https://holoros.github.io/crowded-forests-dashboard/">Remote sensing and mapping</a></h3><p>Lidar and satellite data that carry plot measurements to whole landscapes.<span class="meta" style="display:block;margin-top:6px">Pictured: relative density, 2022; darker is denser.</span></p></div></div>
+<div class="card"><div class="ribbon">Model</div><img class="cover" src="assets/img/interior.jpg" alt="Conifer stand interior" loading="lazy"><div class="b"><h3><a href="https://github.com/advanced-forestry-systems/fvs-modern">Growth and yield modeling</a></h3><p>Equations and simulators that project how trees and stands grow, die and regenerate.</p></div></div>
+<div class="card"><div class="ribbon">Project</div><img class="cover" src="assets/img/working.jpg" alt="Aerial view of a managed forest landscape" loading="lazy"><div class="b"><h3><a href="https://holoros.github.io/perseus-forest-intelligence/">Future forest dynamics</a></h3><p>How climate, disturbance and management change what forests can supply.</p></div></div>
 </div>
 <p class="take"><b>Key takeaway:</b> plot measurements become maps, models and forecasts that inform forest decisions.</p>
 <div class="g g2" style="margin-top:18px">
@@ -124,7 +124,7 @@ footer{background:#082E58;color:#fff;padding:40px 0}footer a{color:#fff}footer .
 </div>
 <h3 style="margin-top:36px">Articles and books per year</h3><!--CHART-->
 <div class="bar"><input id="q" type="search" placeholder="Search title, author or journal" aria-label="Search"><select id="k" aria-label="Type"><option value="pub">Articles and books ({{pub}})</option><option value="preprint">Preprints ({{preprint}})</option><option value="data">Data and software ({{data}})</option><option value="other">Reports, proceedings and theses ({{other}})</option></select><select id="s" aria-label="Sort"><option value="y">Newest</option><option value="c">Most cited</option></select></div>
-<p id="n" class="m"></p><ol id="l">
+<p id="who" class="m" hidden></p><p id="n" class="m"></p><ol id="l">
 <!--ITEMS-->
 </ol>
 <p class="meta">Citation metrics from Google Scholar, {{date}}. Records are compiled automatically from Google Scholar and OpenAlex and may contain classification errors. Articles and books include {{chapters}} book chapters. <a href="https://holoros.github.io/pubtrack/">Publication metrics</a></p></div></section>
@@ -143,17 +143,20 @@ footer{background:#082E58;color:#fff;padding:40px 0}footer a{color:#fff}footer .
 <section class="band" id="people"><div class="w"><div class="sh"><h2>Students, teaching and service</h2><p><a href="https://holoros.github.io/pubtrack/lineage/">Academic lineage</a></p></div>
 <div class="g g2">
 <div class="card"><div class="b"><h3>Current graduate advisees</h3><ul><li>Lila Beck, PhD</li><li>Colton Burgess, MS</li><li>Andrew Sperling, PhD (co-advised with Libin Louis)</li></ul></div></div>
-<div class="card"><div class="b"><h3>Former students</h3><p>Arun K. Bose · Mark Castle · Cen Chen · Emmerson Chivhenge · Jereme Frank · Maren Granstrom · Rei Hayashi · Rongxia Li · Joshua J. Puhlick · Baburam Rijal · Matthew B. Russell · Emily J. Silver · Alyssa Soucy · Jianheng Zhao</p></div></div>
+<!--PEOPLE-->
 <div class="card"><div class="b"><h3>Teaching</h3><ul><li>SFR 402/503, Advanced Forest Measurements and Models</li><li>SFR 575, Advanced Forest Biometrics and Modeling</li><li><a href="https://doi.org/10.1002/9781119998518">Forest Growth and Yield Modeling</a> (Wiley, 2011), with Hann, Kershaw and Vanclay</li></ul><p class="meta"><a href="https://forest.umaine.edu/undergraduate-programs/forestry/">Forestry program</a></p></div></div>
-<div class="card"><div class="b"><h3>Service and recognition</h3><ul><li>Editor in Chief, Mathematical and Computational Forestry and Natural-Resource Sciences, since 2022</li><li>Maine Director, Northeastern States Research Cooperative, since 2016</li><li>National Forest Inventory Technical Specialist, UN FAO, since 2025</li><li>SOMENS Lifetime Achievement Award, 2025</li></ul></div></div>
+<div class="card"><div class="b"><h3>Service and recognition</h3><ul><li>Editor in Chief, <a href="https://portal.issn.org/resource/issn/1946-7664">Mathematical and Computational Forestry and Natural-Resource Sciences</a>, since 2022</li><li>Maine Director, <a href="https://nsrcforest.org/">Northeastern States Research Cooperative</a>, since 2016</li><li><a href="https://www.fao.org/forest-monitoring/our-work/national-forest-inventories/en">National Forest Inventory</a> Technical Specialist, UN FAO, since 2025</li><li>SOMENS Lifetime Achievement Award, 2025</li></ul></div></div>
 </div></div></section>
 </main>
 <footer><div class="w"><img class="nsf" src="assets/logos/nsf.png" alt="National Science Foundation"><p>Research described here is supported in part by the National Science Foundation and USDA NIFA. Aaron Weiskittel's research page; not an official University of Maine publication.</p></div></footer>
 <script>
-const $=i=>document.getElementById(i),L=[...$('l').children];
+const $=i=>document.getElementById(i),L=[...$('l').children];let who='';
+function pick(id,name){who=id;const w=$('who');w.hidden=!id;w.textContent=id?'Showing work with '+name+'. ':'';
+if(id){const x=document.createElement('button');x.type='button';x.textContent='Show all';x.onclick=()=>pick('');w.append(x);$('q').value='';$('k').value='pub';$('publications').scrollIntoView()}draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-who]');if(b)pick(b.dataset.who,b.dataset.name)});
 function draw(){const q=$('q').value.toLowerCase(),k=$('k').value,s=$('s').value;
 L.sort((a,b)=>b.dataset[s]-a.dataset[s]||b.dataset.y-a.dataset.y);
-let n=0;L.forEach(e=>{const on=e.dataset.k===k&&e.textContent.toLowerCase().includes(q);e.hidden=!on;n+=on;$('l').append(e)});
+let n=0;L.forEach(e=>{const on=(!who||(' '+e.dataset.p+' ').includes(' '+who+' '))&&e.dataset.k===k&&e.textContent.toLowerCase().includes(q);e.hidden=!on;n+=on;$('l').append(e)});
 $('n').textContent=n+' records'}
 ['q','k','s'].forEach(i=>$(i).addEventListener('input',draw));draw();
 </script><div id="tip"></div>

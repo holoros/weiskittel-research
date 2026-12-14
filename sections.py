@@ -46,8 +46,19 @@ G.sort(key=lambda r: r['pushed_at'], reverse=True)
 lang = collections.Counter(r['language'] or 'Other' for r in G).most_common()
 top = lang[:5] + ([('Other', sum(n for _,n in lang[5:]))] if len(lang) > 5 else [])
 gh = '<div class="hb" role="img" aria-label="Public repositories by main language">' + ''.join(f'<span>{E(l)}</span><div><i class="{"top" if i==0 else ""}" style="width:{100*n/top[0][1]*0.9:.1f}%"></i>{n}</div>' for i,(l,n) in enumerate(top)) + '</div>'
-def grow(r): return f'<tr><td class="t"><a href="{E(r["html_url"])}">{E(r["full_name"].split("/")[1])}</a></td><td>{E(r["language"] or "")}</td><td>{r["stargazers_count"]}</td><td>{r["pushed_at"][:10]}</td></tr>'
-gh += '<div class="tw"><table><thead><tr><th class="t">Most recently updated</th><th>Language</th><th>Stars</th><th>Updated</th></tr></thead><tbody>' + ''.join(map(grow, G[:8])) + '</tbody></table></div>'
+try: ACT = json.load(open('data/activity.json'))
+except FileNotFoundError: ACT = None
+def n90(r): return ACT['repos'].get(r['full_name'], 0) if ACT else None
+def grow(r): return f'<tr><td class="t"><a href="{E(r["html_url"])}">{E(r["full_name"].split("/")[1])}</a></td><td>{E(r["language"] or "")}</td>' + (f'<td>{n90(r)}</td>' if ACT else '') + f'<td>{r["stargazers_count"]}</td><td>{r["pushed_at"][:10]}</td></tr>'
+gh += '<div class="tw"><table><thead><tr><th class="t">Most recently updated</th><th>Language</th>' + ('<th>Commits, 90 days</th>' if ACT else '') + '<th>Stars</th><th>Updated</th></tr></thead><tbody>' + ''.join(map(grow, G[:8])) + '</tbody></table></div>'
+if ACT:
+    W = ACT['weeks']; peak = max(ACT['counts']) or 1
+    day = lambda d: datetime.date.fromisoformat(d).strftime('%b %-d')
+    act = (f'<h4>Commits per week, last {len(W)} weeks</h4><div class="act" role="img" aria-label="{sum(ACT["counts"])} commits in {len(W)} weeks">' +
+           ''.join(f'<i style="height:{max(100*c/peak, 1.5):.1f}%" title="Week of {day(d)}: {c} commits"></i>' for d,c in zip(W, ACT['counts'])) +
+           f'</div><div class="actx"><span>{day(W[0])}</span><span>peak {peak} in a week</span><span>{day(W[-1])}</span></div>' +
+           f'<p class="meta">{sum(ACT["counts"]):,} commits to the public repositories of <a href="https://github.com/holoros">holoros</a> and <a href="https://github.com/advanced-forestry-systems">advanced-forestry-systems</a>, default branches, automated commits excluded. Updated {day(ACT["date"])}.</p>')
+    gh = act + gh
 gh += f'<details><summary>All {len(G)} repositories</summary><ul>' + ''.join(f'<li><a href="{E(r["html_url"])}">{E(r["full_name"])}</a>. {E((r["description"] or "").replace(" \u2014 ", ": ").replace("\u2014", ", "))}</li>' for r in G) + '</ul></details>'
 
 Z = json.load(open('data/zenodo.json'))
@@ -61,6 +72,24 @@ zn += f'<details><summary>All {len(Z)} records</summary><ul>' + ''.join(f'<li>{z
 tools = tools.replace('@MINI@', '<div class="mini" role="img" aria-label="Articles and books per year">' + ''.join(f'<i style="height:{100*cnt[y]/mx:.0f}%"></i>' for y in yrs) + '</div>')
 stats.update(nz=len(Z), ng=len(G))
 BLOCKS = dict(MEDIA=media, TOOLS=tools, PROGRAMS=programs, CHART=chart, GH=gh, ZN=zn)
+
+# ---- former students: public scholarly profiles only ----
+PEOPLE = [('Arun K. Bose','0000-0001-8581-1651'),('Mark Castle','A5070465886'),('Cen Chen','A5100622586'),('Emmerson Chivhenge','A5018371609'),
+ ('Jereme Frank','A5048500579'),('Maren Granstrom','A5029273802'),('Rei Hayashi','A5068181970'),('Rongxia Li','A5036290087'),('Joshua J. Puhlick','A5080567657'),
+ ('Baburam Rijal','0000-0003-0499-7816'),('Matthew B. Russell','A5008534219'),('Emily J. Silver','A5021743114'),('Alyssa Soucy','0000-0001-6029-6382'),('Jianheng Zhao','0000-0003-0972-9941')]
+def slug(n): return n.split()[-1].lower()
+def same(author, name):
+    a = author.replace('.', ' ').split(); b = name.split()
+    return bool(a) and a[-1].lower() == b[-1].lower() and (a[0].lower() == b[0].lower() or a[0].lower() == b[0][0].lower())
+def tags(authors): return ' '.join(slug(n) for n,_ in PEOPLE if any(same(x, n) for x in authors.split('; ')))
+def profile(i): return ('https://orcid.org/' if i[0] == '0' else 'https://openalex.org/') + i
+def person(n, i):
+    c = sum(slug(n) in tags(r['a']).split() for r in pubs_all)
+    btn = f'<button type="button" data-who="{slug(n)}" data-name="{E(n)}" aria-label="Show {c} articles and books with {E(n)}">{c} paper{"" if c==1 else "s"}</button>' if c else ''
+    return f'<li><a href="{profile(i)}">{E(n)}</a>{btn}</li>'
+pubs_all = [r for r in rows if r['k']=='pub']
+BLOCKS['PEOPLE'] = ('<div class="card"><div class="b"><h3>Former students</h3><ul class="ppl">' + ''.join(person(*p) for p in PEOPLE) +
+  '</ul><p class="meta">Names open an ORCID or OpenAlex profile; counts filter the publication list. More than 60 graduate committees and more than 10 postdoctoral researchers since 2009.</p></div></div>')
 
 # ---- interactive explorer: collaborator map, paper constellation, co-author network, yearly charts ----
 ME = 'A5011502228'
