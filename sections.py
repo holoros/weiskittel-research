@@ -1,5 +1,5 @@
 # Card sections and GitHub / Zenodo trackers; run by build.py (curated lists live here)
-import collections
+import collections, datetime
 E = html.escape
 def A(u, inner, cls='card'): return f'<a class="{cls}" href="{E(u)}">{inner}</a>'
 MEDIA = [
@@ -69,7 +69,7 @@ CATS = [('Disturbance and forest health', r'budworm|insect|disease|\bfire|wildfi
         ('Climate, carbon and productivity', r'climat|carbon|site index|productivity|habitat|warming|site quality'),
         ('Tree form, crowns and biomass', r'taper|volume|allometr|biomass|crown|leaf area|bark|wood|stem form|branch|sapwood|height.diameter'),
         ('Growth, yield and mortality', r'growth|yield|mortality|increment|simulator|\bFVS\b|projection|model'),
-        ('Silviculture and stand dynamics', r'thinn|silvicult|harvest|regenerat|density|management|plantation|stand|spacing|competition|forest')]
+        ('Silviculture and stand dynamics', r'thinn|silvicult|harvest|regenerat|density|management|plantation|stand|spacing|competition')]
 def cat(t):
     for i,(_,p) in enumerate(CATS):
         if re.search(p, t, re.I): return i
@@ -176,18 +176,9 @@ for a, ws in people:
 M = [[len(T[i] & T[j]) if i != j else 0 for j in range(6)] for i in range(6)]
 i, j = max(((i,j) for i in range(6) for j in range(i+1,6)), key=lambda x: M[x[0]][x[1]])
 F.append(('Closest topics', f'{CATS[i][0]} + {CATS[j][0].lower()}', f'{M[i][j]} co-authors have worked with me on both.', [k for k,w in enumerate(works) if w[4] in (i,j) and set(w[5]) & {a for a,_ in people if a in T[i] and a in T[j]}]))
-best = None
-for x, (a, wa) in enumerate(big):
-    for b, wb in big[x+1:]:
-        ka, kb = key(nm(a)), key(nm(b))
-        if wa & wb or any(ka in s and kb in s for s in pubnames): continue
-        com = tp(wa) & tp(wb)
-        if not com: continue
-        score = (min(len(wa), len(wb)), len(com))
-        if not best or score > best[0]: best = (score, a, b, com, wa | wb)
-if best:
-    _, a, b, com, ws = best; c = sorted(com)[0]
-    F.append(('Parallel paths', f'{nm(a)} and {nm(b)}', f'Each has {best[0][0]} or more papers with me, including {CATS[c][0].lower()}, and none with each other in this record.', sorted(ws)))
+span = lambda ws: (min(works[i][1] for i in ws), max(works[i][1] for i in ws))
+a, ws = max(people, key=lambda p: (span(p[1])[1] - span(p[1])[0], len(p[1])))
+F.append(('Longest partnership', nm(a), f'Shared papers from {span(ws)[0]} to {span(ws)[1]}, {len(ws)} in all.', sorted(ws)))
 ip = {}
 for k, w in enumerate(works):
     for q in w[6]: ip.setdefault(q, []).append(k)
@@ -204,14 +195,10 @@ RIB = [('crsf.png','https://crsf.umaine.edu/','Center for Research on Sustainabl
  ('perseus.png','https://perseus.uga.edu/','PERSEUS'),('inspires.png','https://crsf.umaine.edu/inspires/','INSPIRES'),
  ('nefis.png','https://www.nefismembers.org/','NEFIS')]
 BLOCKS['RIBBON'] = '<div class="rib">' + ''.join(f'<a href="{u}" title="{n}"><img src="assets/logos/{f}" alt="{n}" loading="lazy"></a>' for f,u,n in RIB) + '</div>'
-def doi(d): return 'https://doi.org/' + d
-GAL = [('g_cspi','Composite site productivity index for the conterminous US','https://github.com/holoros/cspi-conus','Code repository'),
- ('g_digi','DigiSylva: field and airborne laser data, 2026 preprint',doi('10.5194/essd-2026-773'),'Preprint'),
- ('g_modcap','Investing in forest carbon modeling capacity, 2025',doi('10.1007/s44392-025-00012-5'),'Paper'),
- ('g_gy','Growth and yield models for management decisions, 2025',doi('10.1007/s44392-025-00041-0'),'Paper'),
- ('g_flow','Workflow for continental relative density. Chivhenge et al. 2025, Scientific Data, CC BY-NC-ND 4.0',doi('10.1038/s41597-025-06012-6'), 'Paper'),
- ('tower','Instrument tower above the canopy','','')]
-BLOCKS['GALLERY'] = '<div class="gal">' + ''.join(f'<figure><button type="button" data-u="{u}" data-l="{l}"><img src="assets/img/{f}.jpg" alt="{E(c)}" loading="lazy"></button><figcaption>{E(c)}{f' · <a href="{u}">{l}</a>' if u else ""}</figcaption></figure>' for f,c,u,l in GAL) + '</div>'
+FIG = json.load(open('data/figures.json'))
+slides = ''.join(f'<figure class="slide{" on" if n==0 else ""}"><button type="button" class="zoom" aria-label="Enlarge"><img src="{E(f["src"])}" alt="{E(f["caption"])}"{"" if n<2 else ' loading="lazy"'}></button><figcaption><time datetime="{f["date"]}">{datetime.date.fromisoformat(f["date"]).strftime("%b %Y")}</time><span>{E(f["caption"])}</span>' + (f'<a href="{E(f["url"])}">{E(f["label"])}</a>' if f['url'] else '') + '</figcaption></figure>' for n,f in enumerate(FIG))
+thumbs = ''.join(f'<button type="button" aria-label="{E(f["caption"])}"><img src="{E(f["src"])}" alt="" loading="lazy"></button>' for f in FIG)
+BLOCKS['SHOW'] = f'<div id="show"><div class="stage">{slides}</div><div class="sc"><button type="button" class="pv" aria-label="Previous figure">&#8249;</button><button type="button" class="pp">Pause</button><button type="button" class="nx" aria-label="Next figure">&#8250;</button><div class="th">{thumbs}</div></div></div>'
 # logos on the quick launch tiles where one exists
 for n, f in (('CRSF','crsf.png'), ('NEFIS','nefis.png'), ('Maine Forest Dashboard','mfd.png'), ('PERSEUS Intelligence','perseus.png')):
     BLOCKS['LAUNCH'] = BLOCKS['LAUNCH'].replace(f'</span>{n}</a>', f'</span>{n}<img src="assets/logos/{f}" alt=""></a>')

@@ -1,0 +1,13 @@
+{
+ "zenodo_max": 4,
+ "block": [],
+ "items": [
+  {"local": "assets/img/map_rd.jpg", "date": "2026-12-04", "caption": "Forest relative density across the conterminous US, 2022; darker is denser. Preliminary, not yet peer reviewed.", "url": "https://holoros.github.io/crowded-forests-dashboard/", "label": "Dashboard"},
+  {"repo": "holoros/conversation-forest-value", "path": "wood-travels/2024_maine-wood-exports-world-map_DATA.png", "caption": "Where Maine's wood exports went, 2024."},
+  {"repo": "holoros/conversation-forest-value", "path": "wood-travels/2023_how-maines-trees-are-used-nofooter_DATA.png", "caption": "How Maine's 2023 harvest was used."},
+  {"repo": "advanced-forestry-systems/cspi-conus", "path": "figures_v10/F7_cspi_v21_3c_map.png", "caption": "Composite site productivity index for the conterminous US."},
+  {"repo": "advanced-forestry-systems/cspi-conus", "path": "figures_v10/F10_per_species_ESI_BGI.png", "caption": "Site index and biomass growth increment, by species."},
+  {"local": "assets/img/fig_sdi.png", "date": "2025-10-01", "caption": "Stand density index by forest type. Chivhenge et al. 2025, Scientific Data, CC BY-NC-ND 4.0.", "url": "https://doi.org/10.1038/s41597-025-06012-6", "label": "Paper"},
+  {"local": "assets/img/fig_abm.png", "date": "2025-12-01", "caption": "Small mammal behavior carried into regeneration forecasts. Merz et al. 2025, Scientific Reports, CC BY-NC-ND 4.0.", "url": "https://doi.org/10.1038/s41598-025-29879-2", "label": "Paper"}
+ ]
+}

@@ -18,3 +18,9 @@ under the Creative Commons license named on the page; other article first pages 
 
 Collaborator affiliations in `data/openalex.json` come from OpenAlex. The base map is Natural Earth (world-atlas, us-atlas);
 charts use D3 (ISC license) and topojson-client (ISC license). Paper topics are assigned from title keywords in `sections.py`.
+
+## Rotating gallery
+
+`figures.py` rebuilds it weekly from three sources: the figures listed in `gallery.json` (re-read from their repositories, so a redrawn figure updates itself),
+image files on recent Zenodo records, and anything dropped in `gallery/`. Add a string to `block` in `gallery.json` to hide an item.
+`linkcheck.py` writes `data/linkcheck.json` on each rebuild.

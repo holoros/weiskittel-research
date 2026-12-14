@@ -1,0 +1,58 @@
+[
+ {
+  "src": "assets/img/map_rd.jpg",
+  "date": "2026-12-04",
+  "caption": "Forest relative density across the conterminous US, 2022; darker is denser. Preliminary, not yet peer reviewed.",
+  "url": "https://holoros.github.io/crowded-forests-dashboard/",
+  "label": "Dashboard",
+  "key": "assets/img/map_rd.jpg"
+ },
+ {
+  "src": "assets/auto/b781b881c7b0.jpg",
+  "date": "2026-11-12",
+  "caption": "How Maine's 2023 harvest was used.",
+  "url": "https://github.com/holoros/conversation-forest-value/blob/HEAD/wood-travels/2023_how-maines-trees-are-used-nofooter_DATA.png",
+  "label": "Source",
+  "key": "holoros/conversation-forest-value/wood-travels/2023_how-maines-trees-are-used-nofooter_DATA.png"
+ },
+ {
+  "src": "assets/auto/da78d93de646.jpg",
+  "date": "2026-11-10",
+  "caption": "Where Maine's wood exports went, 2024.",
+  "url": "https://github.com/holoros/conversation-forest-value/blob/HEAD/wood-travels/2024_maine-wood-exports-world-map_DATA.png",
+  "label": "Source",
+  "key": "holoros/conversation-forest-value/wood-travels/2024_maine-wood-exports-world-map_DATA.png"
+ },
+ {
+  "src": "assets/auto/d4550411dfd6.jpg",
+  "date": "2026-06-14",
+  "caption": "Composite site productivity index for the conterminous US.",
+  "url": "https://github.com/advanced-forestry-systems/cspi-conus/blob/HEAD/figures_v10/F7_cspi_v21_3c_map.png",
+  "label": "Source",
+  "key": "advanced-forestry-systems/cspi-conus/figures_v10/F7_cspi_v21_3c_map.png"
+ },
+ {
+  "src": "assets/auto/4dbe5f6a846e.jpg",
+  "date": "2026-06-14",
+  "caption": "Site index and biomass growth increment, by species.",
+  "url": "https://github.com/advanced-forestry-systems/cspi-conus/blob/HEAD/figures_v10/F10_per_species_ESI_BGI.png",
+  "label": "Source",
+  "key": "advanced-forestry-systems/cspi-conus/figures_v10/F10_per_species_ESI_BGI.png"
+ },
+ {
+  "src": "assets/img/fig_abm.png",
+  "date": "2025-12-01",
+  "caption": "Small mammal behavior carried into regeneration forecasts. Merz et al. 2025, Scientific Reports, CC BY-NC-ND 4.0.",
+  "url": "https://doi.org/10.1038/s41598-025-29879-2",
+  "label": "Paper",
+  "key": "assets/img/fig_abm.png"
+ },
+ {
+  "src": "assets/img/fig_sdi.png",
+  "date": "2025-10-01",
+  "caption": "Stand density index by forest type. Chivhenge et al. 2025, Scientific Data, CC BY-NC-ND 4.0.",
+  "url": "https://doi.org/10.1038/s41597-025-06012-6",
+  "label": "Paper",
+  "key": "assets/img/fig_sdi.png"
+ }
+]

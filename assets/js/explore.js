@@ -139,4 +139,3 @@ document.querySelectorAll('.fd button').forEach(b=>b.onclick=()=>{const[t,ws]=C.
   document.querySelector('.drill').scrollIntoView({behavior:'smooth',block:'center'})});
 })();
 
-(()=>{const lb=document.querySelector('#lb');document.querySelectorAll('.gal button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img'),p=lb.querySelector('p');lb.querySelector('img').src=i.src;lb.querySelector('img').alt=i.alt;p.textContent=b.closest('figure').querySelector('figcaption').textContent.split(' \u00b7 ')[0]+' ';if(b.dataset.u){const a=document.createElement('a');a.href=b.dataset.u;a.textContent=b.dataset.l;p.append(a)}lb.showModal()});lb.onclick=e=>{if(e.target===lb)lb.close()}})();
