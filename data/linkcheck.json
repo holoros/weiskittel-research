@@ -1,19 +1,10 @@
 {
  "date": "2026-12-14",
  "checked": 424,
- "broken": [
-  [
-   "https://forest.umaine.edu/people/directory/aaron-weiskittel/",
-   404
-  ]
- ],
+ "broken": [],
  "blocked_or_unverified": [
   [
    "https://downeast.com/land-wildlife/protecting-maine-forests-climate-change/",
-   403
-  ],
-  [
-   "https://scholar.google.com/citations?user=e7z1aLEAAAAJ",
    403
   ]
  ]
