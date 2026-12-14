@@ -104,7 +104,7 @@ BLOCKS['CHART'] = ('<div class="g g2 vz2"><div class="vz"><h3>Papers per year by
 
 # ---- launchpad and connection graph ----
 LAUNCH = [('Profile','Google Scholar','https://scholar.google.com/citations?user=e7z1aLEAAAAJ'),('Profile','ORCID','https://orcid.org/0000-0003-2534-4478'),
- ('Profile','Faculty page','https://forest.umaine.edu/people/directory/aaron-weiskittel/'),('Center','CRSF','https://crsf.umaine.edu/'),
+ ('Profile','UMaine directory','https://umaine.edu/directory/school-of-forest-resources-faculty-staff/'),('Center','CRSF','https://crsf.umaine.edu/'),
  ('Dashboard','Maine Forest Dashboard',TOOLS[0][0]),('Dashboard','PERSEUS Intelligence',TOOLS[1][0]),('Dashboard','Crowded forests',TOOLS[2][0]),('Dashboard','Publication tracker',TOOLS[3][0]),
  ('Code and data','GitHub','https://github.com/holoros'),('Code and data','Zenodo','https://zenodo.org/search?q=creators.orcid%3A%220000-0003-2534-4478%22'),
  ('Service','NEFIS',TOOLS[6][0]),('Service','Intelligent GeoSolutions',TOOLS[7][0])]
