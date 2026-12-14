@@ -1,6 +1,6 @@
 {
  "zenodo_max": 4,
- "block": [],
+ "block": ["zenodo/25140949"],
  "items": [
   {"local": "assets/img/map_rd.jpg", "date": "2026-12-04", "caption": "Forest relative density across the conterminous US, 2022; darker is denser. Preliminary, not yet peer reviewed.", "url": "https://holoros.github.io/crowded-forests-dashboard/", "label": "Dashboard"},
   {"repo": "holoros/conversation-forest-value", "path": "wood-travels/2024_maine-wood-exports-world-map_DATA.png", "caption": "Where Maine's wood exports went, 2024."},

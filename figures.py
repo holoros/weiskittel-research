@@ -43,6 +43,7 @@ try:
     seen, n = set(), 0
     for r in hits:
         title = re.sub(r'<[^>]+>', '', r['metadata']['title']).strip()
+        title = re.sub(r'^(Data and code|Code and data|Data): ', '', title)
         imgs = [f for f in r.get('files', []) if f['key'].lower().endswith(('.png', '.jpg', '.jpeg')) and f.get('size', 0) < 25_000_000
                 and not re.search(r'logo|icon|draft|thumb|qr', f['key'], re.I)]
         if not imgs or title in seen or n >= C['zenodo_max']: continue

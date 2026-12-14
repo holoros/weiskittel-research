@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["gallery.json", "gallery/**", "figures.py", "sections.py", "template.html", "fetch.py", "build.py"]
+    paths: ["gallery.json", "gallery/**", "figures.py", "sections.py", "template.html", "fetch.py", "build.py", "curate.json"]
 permissions:
   contents: write
   pages: write
