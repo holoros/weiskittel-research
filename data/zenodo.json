@@ -7,7 +7,13 @@
 "stats": {
 "unique_downloads": 11013,
 "unique_views": 668
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Sprecher, Irene",
+"Gottesman, Aviva",
+"Rice, Ben"
+]
 },
 {
 "doi": "10.5281/zenodo.24756359",
@@ -17,7 +23,10 @@
 "stats": {
 "unique_downloads": 2757,
 "unique_views": 353
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.24987759",
@@ -27,7 +36,10 @@
 "stats": {
 "unique_downloads": 85,
 "unique_views": 20
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.24972642",
@@ -37,7 +49,10 @@
 "stats": {
 "unique_downloads": 106,
 "unique_views": 3
-}
+},
+"creators": [
+"Weiskittel, Aaron"
+]
 },
 {
 "doi": "10.5281/zenodo.24796635",
@@ -47,7 +62,10 @@
 "stats": {
 "unique_downloads": 96,
 "unique_views": 10
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.24783896",
@@ -57,7 +75,10 @@
 "stats": {
 "unique_downloads": 195,
 "unique_views": 10
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.24664419",
@@ -67,7 +88,10 @@
 "stats": {
 "unique_downloads": 340,
 "unique_views": 27
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.24418460",
@@ -77,7 +101,13 @@
 "stats": {
 "unique_downloads": 527,
 "unique_views": 16
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Maguire, Douglas A.",
+"Kenefic, Laura S.",
+"Seymour, Robert S."
+]
 },
 {
 "doi": "10.5281/zenodo.24397020",
@@ -87,7 +117,10 @@
 "stats": {
 "unique_downloads": 0,
 "unique_views": 29
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.23110210",
@@ -97,7 +130,12 @@
 "stats": {
 "unique_downloads": 162,
 "unique_views": 5
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Daigneault, Adam R.",
+"Coulston, John"
+]
 },
 {
 "doi": "10.5281/zenodo.23110262",
@@ -107,7 +145,11 @@
 "stats": {
 "unique_downloads": 756,
 "unique_views": 226
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Daigneault, Adam R."
+]
 },
 {
 "doi": "10.5281/zenodo.23113859",
@@ -117,7 +159,11 @@
 "stats": {
 "unique_downloads": 320,
 "unique_views": 145
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Daigneault, Adam R."
+]
 },
 {
 "doi": "10.5281/zenodo.23328554",
@@ -127,7 +173,14 @@
 "stats": {
 "unique_downloads": 3786,
 "unique_views": 260
-}
+},
+"creators": [
+"Weiskittel, Aaron",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W.",
+"Harris, Lucas B.",
+"Littlefield, Caitlin E."
+]
 },
 {
 "doi": "10.5281/zenodo.24148934",
@@ -137,7 +190,15 @@
 "stats": {
 "unique_downloads": 454,
 "unique_views": 139
-}
+},
+"creators": [
+"Chivhenge, Emmerson",
+"Weiskittel, Aaron R.",
+"Ray, David G.",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W.",
+"Daigneault, Adam"
+]
 },
 {
 "doi": "10.5281/zenodo.23802937",
@@ -147,7 +208,14 @@
 "stats": {
 "unique_downloads": 77,
 "unique_views": 34
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Chivhenge, Emmerson",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W.",
+"Daigneault, Adam"
+]
 },
 {
 "doi": "10.5281/zenodo.23788727",
@@ -157,7 +225,10 @@
 "stats": {
 "unique_downloads": 437,
 "unique_views": 38
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.23670727",
@@ -167,7 +238,10 @@
 "stats": {
 "unique_downloads": 1968,
 "unique_views": 154
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.23571234",
@@ -177,7 +251,14 @@
 "stats": {
 "unique_downloads": 77,
 "unique_views": 133
-}
+},
+"creators": [
+"Wei, Xinyuan",
+"Zhao, Jianheng",
+"Hayes, Daniel",
+"Daigneault, Adam",
+"Weiskittel, Aaron"
+]
 },
 {
 "doi": "10.5281/zenodo.23477608",
@@ -187,7 +268,10 @@
 "stats": {
 "unique_downloads": 105,
 "unique_views": 85
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.23417827",
@@ -197,7 +281,14 @@
 "stats": {
 "unique_downloads": 232,
 "unique_views": 48
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Chivhenge, Emmerson",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W.",
+"Daigneault, Adam"
+]
 },
 {
 "doi": "10.5281/zenodo.23406410",
@@ -207,7 +298,10 @@
 "stats": {
 "unique_downloads": 491,
 "unique_views": 52
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.23122536",
@@ -217,7 +311,12 @@
 "stats": {
 "unique_downloads": 414,
 "unique_views": 36
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Daigneault, Adam",
+"Woodall, Christopher W."
+]
 },
 {
 "doi": "10.5281/zenodo.23271091",
@@ -227,7 +326,15 @@
 "stats": {
 "unique_downloads": 130,
 "unique_views": 25
-}
+},
+"creators": [
+"Chivhenge, Emmerson",
+"Weiskittel, Aaron R.",
+"Ray, David G.",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W.",
+"Daigneault, Adam"
+]
 },
 {
 "doi": "10.5281/zenodo.22997715",
@@ -237,7 +344,10 @@
 "stats": {
 "unique_downloads": 267,
 "unique_views": 24
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.22980251",
@@ -247,7 +357,10 @@
 "stats": {
 "unique_downloads": 206,
 "unique_views": 20
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.22967452",
@@ -257,7 +370,10 @@
 "stats": {
 "unique_downloads": 332,
 "unique_views": 23
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.22967250",
@@ -267,7 +383,10 @@
 "stats": {
 "unique_downloads": 161,
 "unique_views": 36
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.22803837",
@@ -277,7 +396,14 @@
 "stats": {
 "unique_downloads": 56,
 "unique_views": 49
-}
+},
+"creators": [
+"Weiskittel, Aaron",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W.",
+"Harris, Lucas B.",
+"Littlefield, Caitlin E."
+]
 },
 {
 "doi": "10.5281/zenodo.22796520",
@@ -287,7 +413,11 @@
 "stats": {
 "unique_downloads": 326,
 "unique_views": 165
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Center for Research on Sustainable Forests"
+]
 },
 {
 "doi": "10.5281/zenodo.22036656",
@@ -297,7 +427,12 @@
 "stats": {
 "unique_downloads": 693,
 "unique_views": 217
-}
+},
+"creators": [
+"Weiskittel, Aaron",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W."
+]
 },
 {
 "doi": "10.5281/zenodo.21837443",
@@ -307,7 +442,12 @@
 "stats": {
 "unique_downloads": 40630,
 "unique_views": 3251
-}
+},
+"creators": [
+"Weiskittel, Aaron",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W."
+]
 },
 {
 "doi": "10.5281/zenodo.21500854",
@@ -317,7 +457,12 @@
 "stats": {
 "unique_downloads": 1245,
 "unique_views": 674
-}
+},
+"creators": [
+"Weiskittel, Aaron",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W."
+]
 },
 {
 "doi": "10.5281/zenodo.21241265",
@@ -327,7 +472,10 @@
 "stats": {
 "unique_downloads": 494,
 "unique_views": 30
-}
+},
+"creators": [
+"Weiskittel, Aaron"
+]
 },
 {
 "doi": "10.5281/zenodo.21088667",
@@ -337,7 +485,10 @@
 "stats": {
 "unique_downloads": 383,
 "unique_views": 65
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.21088367",
@@ -347,7 +498,10 @@
 "stats": {
 "unique_downloads": 11,
 "unique_views": 33
-}
+},
+"creators": [
+"Weiskittel, Aaron"
+]
 },
 {
 "doi": "10.5281/zenodo.21079151",
@@ -357,7 +511,10 @@
 "stats": {
 "unique_downloads": 629,
 "unique_views": 161
-}
+},
+"creators": [
+"Weiskittel, Aaron"
+]
 },
 {
 "doi": "10.5281/zenodo.20981913",
@@ -367,7 +524,10 @@
 "stats": {
 "unique_downloads": 1435,
 "unique_views": 550
-}
+},
+"creators": [
+"Weiskittel, Aaron"
+]
 },
 {
 "doi": "10.5281/zenodo.20963079",
@@ -377,7 +537,10 @@
 "stats": {
 "unique_downloads": 169,
 "unique_views": 75
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20960462",
@@ -387,7 +550,10 @@
 "stats": {
 "unique_downloads": 131,
 "unique_views": 96
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20837628",
@@ -397,7 +563,11 @@
 "stats": {
 "unique_downloads": 638,
 "unique_views": 172
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Daigneault, Adam R."
+]
 },
 {
 "doi": "10.5281/zenodo.20832391",
@@ -407,7 +577,10 @@
 "stats": {
 "unique_downloads": 533,
 "unique_views": 83
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20815517",
@@ -417,7 +590,115 @@
 "stats": {
 "unique_downloads": 12414,
 "unique_views": 9892
-}
+},
+"creators": [
+"Fischer, Fabian J\u00f6rg",
+"Chave, Jerome",
+"Zanne, Amy",
+"Jucker, Tommaso",
+"Fajardo, Alex",
+"Fayolle, Adeline",
+"Ferreira de Lima, Renato Augusto",
+"Vieilledent, Ghislain",
+"Beeckman, Hans",
+"Hubau, Wannes",
+"De Mil, Tom",
+"Wallenus, Daniel",
+"Aldana, Ana Mar\u00eda",
+"Alvarez-Davila, Esteban",
+"Alves, Luciana",
+"Apgaua, Deborah Mattos Guimar\u00e3es",
+"Arcanjo, F\u00e1tima",
+"Bastin, Jean-Francois",
+"Bilous, Andrii",
+"Birnbaum, Philippe",
+"Blyshchyk, Volodymyr",
+"Borah, Joli",
+"Boukili, Vanessa",
+"Camarero, J. Julio",
+"Casas Caro, Luisa Fernanda",
+"Cazzolla Gatti, Roberto",
+"Chambers, Jeffrey Q",
+"Chimbioputo Fabiano, Ezequiel",
+"Choat, Brendan",
+"Conti, Georgina",
+"Cornwell, Will",
+"Dar, Javid Ahmad",
+"Das, Ashesh Kumar",
+"Dobler, Magnus",
+"Dougabka, Dao",
+"Edwards, David",
+"Evans, Robert",
+"Falster, Daniel",
+"Fearnside, Philip",
+"Flores, Olivier",
+"Fyllas, Nikolaos",
+"Gerard, Jean",
+"Goodman, Rosa",
+"Guibal, Daniel",
+"Henao-Diaz, Luis Francisco",
+"Herv\u00e9, Vincent",
+"Hietz, Peter",
+"Homeier, J\u00fcrgen",
+"Ibanez, Thomas, Paul",
+"Ilic, Hugo",
+"Jansen, Steven",
+"Kalita, Rinku Moni",
+"Kenzo, Tanaka",
+"Kindermann, Liana",
+"Kothandaraman, Subashree",
+"Kotowska, Martyna",
+"Kubota, Yasuhiro",
+"Langbour, Patrick",
+"Lawson, James",
+"de Lima, Andr\u00e9 Luiz Alves",
+"Link, Roman Mathias",
+"Linst\u00e4dter, Anja",
+"L\u00f3pez, Rosana",
+"Macinnis-Ng, Cate",
+"Magnago, Luiz",
+"Martin, Adam Robert",
+"Matheny, Ashley Michelle",
+"McCarthy, James",
+"Miller, Regis B",
+"Nath, Arun Jyoti",
+"Nelson, Bruce",
+"Njana, Marco",
+"Nogueira, Euler Melo",
+"Oliveira, Alexandre",
+"Oliveira, Rafael",
+"Olson, Mark",
+"Onoda, Yusuke",
+"Paul, Keryn",
+"Piotto, Daniel",
+"Radtke, Phil",
+"Razafindratsima, Onja",
+"Ramananantoandro, Tahiana",
+"Read, Jennifer",
+"Richardson, Sarah",
+"de la Riva, Enrique G",
+"Rodriguez Reyes, Oris",
+"Rolim, Samir",
+"Rolo, Victor",
+"Rosell, Julieta A.",
+"Salguero-Gomez, Roberto",
+"Santini, Nadia",
+"Schuldt, Bernhard",
+"Schwendenmann, Luitgard",
+"Sellin, Arne",
+"Staples, Timothy",
+"Stevenson, Pablo R",
+"Sundarapandian, Somaiah",
+"van der Sande, Masha",
+"Thibaut, Bernard",
+"Tng, David",
+"Torezan, Jose Marcelo",
+"Villanueva, Boris",
+"Weiskittel, Aaron",
+"Wells, Jessie",
+"Wright, S Joseph",
+"Zieminska, Kasia"
+]
 },
 {
 "doi": "10.5281/zenodo.20787264",
@@ -427,7 +708,10 @@
 "stats": {
 "unique_downloads": 594,
 "unique_views": 88
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20773758",
@@ -437,7 +721,14 @@
 "stats": {
 "unique_downloads": 996,
 "unique_views": 499
-}
+},
+"creators": [
+"Weiskittel, Aaron R.",
+"Chivhenge, Emmerson",
+"Woodall, Christopher W.",
+"D'Amato, Anthony W.",
+"Daigneault, Adam"
+]
 },
 {
 "doi": "10.5281/zenodo.20760580",
@@ -447,7 +738,10 @@
 "stats": {
 "unique_downloads": 435,
 "unique_views": 69
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20693111",
@@ -457,7 +751,10 @@
 "stats": {
 "unique_downloads": 4351,
 "unique_views": 376
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20688462",
@@ -467,7 +764,10 @@
 "stats": {
 "unique_downloads": 251,
 "unique_views": 146
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20555667",
@@ -477,7 +777,10 @@
 "stats": {
 "unique_downloads": 321,
 "unique_views": 45
-}
+},
+"creators": [
+"Weiskittel, Aaron"
+]
 },
 {
 "doi": "10.5281/zenodo.20526411",
@@ -487,7 +790,10 @@
 "stats": {
 "unique_downloads": 143,
 "unique_views": 52
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20525568",
@@ -497,7 +803,10 @@
 "stats": {
 "unique_downloads": 795,
 "unique_views": 206
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516965",
@@ -507,7 +816,10 @@
 "stats": {
 "unique_downloads": 757,
 "unique_views": 59
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516956",
@@ -517,7 +829,10 @@
 "stats": {
 "unique_downloads": 2176,
 "unique_views": 53
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516944",
@@ -527,7 +842,10 @@
 "stats": {
 "unique_downloads": 976,
 "unique_views": 65
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516936",
@@ -537,7 +855,10 @@
 "stats": {
 "unique_downloads": 862,
 "unique_views": 61
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516930",
@@ -547,7 +868,10 @@
 "stats": {
 "unique_downloads": 831,
 "unique_views": 70
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516914",
@@ -557,7 +881,10 @@
 "stats": {
 "unique_downloads": 2608,
 "unique_views": 58
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516902",
@@ -567,7 +894,10 @@
 "stats": {
 "unique_downloads": 697,
 "unique_views": 54
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516894",
@@ -577,7 +907,10 @@
 "stats": {
 "unique_downloads": 733,
 "unique_views": 55
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516888",
@@ -587,7 +920,10 @@
 "stats": {
 "unique_downloads": 786,
 "unique_views": 69
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516877",
@@ -597,7 +933,10 @@
 "stats": {
 "unique_downloads": 946,
 "unique_views": 60
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516874",
@@ -607,7 +946,10 @@
 "stats": {
 "unique_downloads": 748,
 "unique_views": 73
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516836",
@@ -617,7 +959,10 @@
 "stats": {
 "unique_downloads": 1357,
 "unique_views": 64
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516832",
@@ -627,7 +972,10 @@
 "stats": {
 "unique_downloads": 1081,
 "unique_views": 71
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.20516827",
@@ -637,7 +985,10 @@
 "stats": {
 "unique_downloads": 633,
 "unique_views": 63
-}
+},
+"creators": [
+"Weiskittel, Aaron R."
+]
 },
 {
 "doi": "10.5281/zenodo.19509367",
@@ -647,7 +998,14 @@
 "stats": {
 "unique_downloads": 34,
 "unique_views": 217
-}
+},
+"creators": [
+"Chivhenge, Emmerson",
+"Weiskittel, Aaron",
+"Woodall, Christopher",
+"D'Amato, Anthony",
+"Daigneault, Adam"
+]
 },
 {
 "doi": "10.5281/zenodo.19505895",
@@ -657,7 +1015,14 @@
 "stats": {
 "unique_downloads": 14,
 "unique_views": 161
-}
+},
+"creators": [
+"Chivhenge, Emmerson",
+"Weiskittel, Aaron. R",
+"Woodall, Christopher. W",
+"D'Amato, Anthony",
+"Adam, Daigneault"
+]
 },
 {
 "doi": "10.5281/zenodo.14691971",
@@ -667,6 +1032,11 @@
 "stats": {
 "unique_downloads": 120,
 "unique_views": 89
-}
+},
+"creators": [
+"Itter, Malcolm",
+"Finley, Andrew",
+"Weiskittel, Aaron"
+]
 }
 ]

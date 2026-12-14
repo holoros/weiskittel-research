@@ -14,4 +14,7 @@
 Not checked against Crossref: chapter author lists, and Zenodo, Figshare and arXiv DOIs.
 
 Images and logos in `assets/` belong to their owners. Article first pages and figures are reproduced unmodified
-under the Creative Commons license named on the page. Fonts (Source Sans 3, Source Serif 4) are under the SIL Open Font License.
+under the Creative Commons license named on the page; other article first pages are thumbnails of the author's own papers and remain the publisher's copyright. Fonts (Source Sans 3, Source Serif 4) are under the SIL Open Font License.
+
+Collaborator affiliations in `data/openalex.json` come from OpenAlex. The base map is Natural Earth (world-atlas, us-atlas);
+charts use D3 (ISC license) and topojson-client (ISC license). Paper topics are assigned from title keywords in `sections.py`.

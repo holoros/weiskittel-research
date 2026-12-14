@@ -38,7 +38,7 @@ for r in w.itertuples():
     d = C['doi'].get(d, d)
     rows.append(dict(t=clean(r.title), y=int(r.year) if pd.notna(r.year) else 0, v=clean_venue(r.venue), d=d,
         a=clean(r.authors) if pd.notna(r.authors) else '', c=int(r.c), k=r.k, x=int(d in C['correction']),
-        ch=int(r.type=='book-chapter')))
+        ch=int(r.type=='book-chapter'), oa=str(r.openalex_id) if pd.notna(r.openalex_id) else ''))
 rows.sort(key=lambda r:(-r['y'],-r['c']))
 n = {k: sum(r['k']==k for r in rows) for k in order}
 stats = dict(cites=f"{int(p.total_citations):,}", h=int(p.h_reported), i10=int(p.i10_reported), date=str(run.snapshot_date),
@@ -48,7 +48,9 @@ def item(r):
     t = re.sub(SP, r'<em>\1</em>', html.escape(r['t']))
     if r['d']: t = f'<a href="https://doi.org/{urllib.parse.quote(r["d"], safe="/:().;-_")}">{t}</a>'
     m = ', '.join(x for x in [html.escape(r['v']), str(r['y'] or '')] if x)
-    a = html.escape(r['a'].replace('; ', ', ').rstrip('. '))
+    names = [x for x in r['a'].rstrip('. ').split('; ') if x]
+    a = html.escape(', '.join(names))
+    if len(names) > 10: a = html.escape(', '.join(names[:6])) + f' and {len(names)-6} others<span hidden>, ' + html.escape(', '.join(names[6:])) + '</span>'
     extra = (f" · cited {r['c']}" if r['c'] else '') + (' · correction published' if r['x'] else '')
     return f'<li data-k="{r["k"]}" data-y="{r["y"]}" data-c="{r["c"]}">{t}<div class="m">{a+". " if a else ""}{m}{extra}</div></li>'
 exec(open('sections.py').read())
