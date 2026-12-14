@@ -1,4 +1,4 @@
-"""Build the lab hub page from a pubtrack clone:  python3 build.py path/to/pubtrack out.html"""
+"""Build the research landing page:  python3 build.py path/to/pubtrack index.html"""
 import sys, json, re, html, urllib.parse
 import pandas as pd
 src, out = sys.argv[1].rstrip('/'), sys.argv[2]
@@ -51,7 +51,9 @@ def item(r):
     a = html.escape(r['a'].replace('; ', ', ').rstrip('. '))
     extra = (f" · cited {r['c']}" if r['c'] else '') + (' · correction published' if r['x'] else '')
     return f'<li data-k="{r["k"]}" data-y="{r["y"]}" data-c="{r["c"]}">{t}<div class="m">{a+". " if a else ""}{m}{extra}</div></li>'
+exec(open('sections.py').read())
 page = open('template.html').read()
+for tag,block in BLOCKS.items(): page = page.replace('<!--%s-->'%tag, block)
 for key,val in stats.items(): page = page.replace('{{%s}}'%key, html.escape(str(val)))
 page = page.replace('<!--ITEMS-->', '\n'.join(item(r) for r in rows))
 open(out,'w').write(page)
