@@ -1,16 +1,8 @@
 [
  {
-  "src": "assets/auto/985e55bb74a8.jpg",
-  "date": "2026-12-13",
-  "caption": "Acacia koa individual-tree growth and yield data and prediction functions (Hawaii, 1949-2025).",
-  "url": "https://doi.org/10.5281/zenodo.25140949",
-  "label": "Data record",
-  "key": "zenodo/25140949/00_koa_graphical_abstract.png"
- },
- {
   "src": "assets/auto/250da54807fa.jpg",
   "date": "2026-12-12",
-  "caption": "Data and code: Carbon lost per disturbance is rising in western US forests as fire increases and its tie to stand density loosens.",
+  "caption": "Carbon lost per disturbance is rising in western US forests as fire increases and its tie to stand density loosens.",
   "url": "https://doi.org/10.5281/zenodo.24756359",
   "label": "Data record",
   "key": "zenodo/24756359/00_rd_disturbance_annual_risk_graphical_abstract.png"
@@ -38,6 +30,14 @@
   "url": "https://holoros.github.io/crowded-forests-dashboard/",
   "label": "Dashboard",
   "key": "assets/img/map_rd.jpg"
+ },
+ {
+  "src": "assets/auto/c7c929384d93.jpg",
+  "date": "2026-12-03",
+  "caption": "Twelve kilometer hexagon maps of modeled forest disturbance risk, carbon transfer, crowding damage and growth leveling point for the lower 48 states.",
+  "url": "https://doi.org/10.5281/zenodo.24796635",
+  "label": "Data record",
+  "key": "zenodo/24796635/00_crowded-hex12_graphical_abstract.png"
  },
  {
   "src": "assets/auto/b781b881c7b0.jpg",
