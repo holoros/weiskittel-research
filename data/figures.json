@@ -1,5 +1,13 @@
 [
  {
+  "src": "assets/auto/1e96aa6099b2.jpg",
+  "date": "2026-12-14",
+  "caption": "Acacia koa individual-tree growth and yield data and prediction functions (Hawaii, 1949-2025).",
+  "url": "https://doi.org/10.5281/zenodo.25217466",
+  "label": "Data record",
+  "key": "zenodo/25217466/00_koa_graphical_abstract.png"
+ },
+ {
   "src": "assets/auto/f195ef6e8926.jpg",
   "date": "2026-12-13",
   "caption": "Koa growth and yield, site response and map validation.",
@@ -38,14 +46,6 @@
   "url": "https://holoros.github.io/crowded-forests-dashboard/",
   "label": "Dashboard",
   "key": "assets/img/map_rd.jpg"
- },
- {
-  "src": "assets/auto/c7c929384d93.jpg",
-  "date": "2026-12-03",
-  "caption": "Twelve kilometer hexagon maps of modeled forest disturbance risk, carbon transfer, crowding damage and growth leveling point for the lower 48 states.",
-  "url": "https://doi.org/10.5281/zenodo.24796635",
-  "label": "Data record",
-  "key": "zenodo/24796635/00_crowded-hex12_graphical_abstract.png"
  },
  {
   "src": "assets/auto/b781b881c7b0.jpg",

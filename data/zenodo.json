@@ -1,8 +1,8 @@
 [
 {
-"doi": "10.5281/zenodo.25140949",
+"doi": "10.5281/zenodo.25217466",
 "title": "Acacia koa individual-tree growth and yield data and prediction functions (Hawaii, 1949-2025)",
-"date": "2026-12-13",
+"date": "2026-12-14",
 "type": "dataset",
 "creators": [
 "Weiskittel, Aaron R.",
@@ -11,8 +11,8 @@
 "Rice, Ben"
 ],
 "stats": {
-"unique_downloads": 11204,
-"unique_views": 669
+"unique_downloads": 11609,
+"unique_views": 679
 }
 },
 {
@@ -24,8 +24,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 2757,
-"unique_views": 353
+"unique_downloads": 2993,
+"unique_views": 365
 }
 },
 {
@@ -64,7 +64,7 @@
 ],
 "stats": {
 "unique_downloads": 96,
-"unique_views": 10
+"unique_views": 17
 }
 },
 {
@@ -76,7 +76,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 195,
+"unique_downloads": 197,
 "unique_views": 10
 }
 },
@@ -89,7 +89,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 340,
+"unique_downloads": 346,
 "unique_views": 27
 }
 },
@@ -105,8 +105,8 @@
 "Seymour, Robert S."
 ],
 "stats": {
-"unique_downloads": 527,
-"unique_views": 16
+"unique_downloads": 550,
+"unique_views": 17
 }
 },
 {
@@ -134,7 +134,7 @@
 ],
 "stats": {
 "unique_downloads": 162,
-"unique_views": 5
+"unique_views": 6
 }
 },
 {
@@ -147,8 +147,8 @@
 "Daigneault, Adam R."
 ],
 "stats": {
-"unique_downloads": 756,
-"unique_views": 226
+"unique_downloads": 769,
+"unique_views": 227
 }
 },
 {
@@ -161,8 +161,8 @@
 "Daigneault, Adam R."
 ],
 "stats": {
-"unique_downloads": 320,
-"unique_views": 145
+"unique_downloads": 328,
+"unique_views": 149
 }
 },
 {
@@ -178,8 +178,8 @@
 "Littlefield, Caitlin E."
 ],
 "stats": {
-"unique_downloads": 3815,
-"unique_views": 260
+"unique_downloads": 3858,
+"unique_views": 266
 }
 },
 {
@@ -196,8 +196,8 @@
 "Daigneault, Adam"
 ],
 "stats": {
-"unique_downloads": 454,
-"unique_views": 139
+"unique_downloads": 456,
+"unique_views": 140
 }
 },
 {
@@ -213,8 +213,8 @@
 "Daigneault, Adam"
 ],
 "stats": {
-"unique_downloads": 77,
-"unique_views": 34
+"unique_downloads": 81,
+"unique_views": 35
 }
 },
 {
@@ -226,8 +226,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 440,
-"unique_views": 38
+"unique_downloads": 444,
+"unique_views": 39
 }
 },
 {
@@ -239,8 +239,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 1968,
-"unique_views": 154
+"unique_downloads": 1975,
+"unique_views": 155
 }
 },
 {
@@ -256,8 +256,8 @@
 "Weiskittel, Aaron"
 ],
 "stats": {
-"unique_downloads": 77,
-"unique_views": 133
+"unique_downloads": 79,
+"unique_views": 136
 }
 },
 {
@@ -269,7 +269,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 105,
+"unique_downloads": 106,
 "unique_views": 85
 }
 },
@@ -286,7 +286,7 @@
 "Daigneault, Adam"
 ],
 "stats": {
-"unique_downloads": 232,
+"unique_downloads": 234,
 "unique_views": 48
 }
 },
@@ -299,7 +299,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 491,
+"unique_downloads": 493,
 "unique_views": 52
 }
 },
@@ -314,7 +314,7 @@
 "Woodall, Christopher W."
 ],
 "stats": {
-"unique_downloads": 414,
+"unique_downloads": 422,
 "unique_views": 36
 }
 },
@@ -332,8 +332,8 @@
 "Daigneault, Adam"
 ],
 "stats": {
-"unique_downloads": 130,
-"unique_views": 25
+"unique_downloads": 131,
+"unique_views": 26
 }
 },
 {
@@ -346,7 +346,7 @@
 ],
 "stats": {
 "unique_downloads": 267,
-"unique_views": 24
+"unique_views": 26
 }
 },
 {
@@ -358,7 +358,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 206,
+"unique_downloads": 207,
 "unique_views": 20
 }
 },
@@ -371,7 +371,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 332,
+"unique_downloads": 335,
 "unique_views": 23
 }
 },
@@ -415,8 +415,8 @@
 "Center for Research on Sustainable Forests"
 ],
 "stats": {
-"unique_downloads": 326,
-"unique_views": 165
+"unique_downloads": 338,
+"unique_views": 167
 }
 },
 {
@@ -430,8 +430,8 @@
 "D'Amato, Anthony W."
 ],
 "stats": {
-"unique_downloads": 693,
-"unique_views": 217
+"unique_downloads": 701,
+"unique_views": 224
 }
 },
 {
@@ -445,8 +445,8 @@
 "D'Amato, Anthony W."
 ],
 "stats": {
-"unique_downloads": 40630,
-"unique_views": 3251
+"unique_downloads": 41073,
+"unique_views": 3264
 }
 },
 {
@@ -460,8 +460,8 @@
 "D'Amato, Anthony W."
 ],
 "stats": {
-"unique_downloads": 1245,
-"unique_views": 674
+"unique_downloads": 1262,
+"unique_views": 687
 }
 },
 {
@@ -486,8 +486,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 383,
-"unique_views": 65
+"unique_downloads": 384,
+"unique_views": 66
 }
 },
 {
@@ -512,7 +512,7 @@
 "Weiskittel, Aaron"
 ],
 "stats": {
-"unique_downloads": 629,
+"unique_downloads": 636,
 "unique_views": 161
 }
 },
@@ -525,8 +525,8 @@
 "Weiskittel, Aaron"
 ],
 "stats": {
-"unique_downloads": 1439,
-"unique_views": 550
+"unique_downloads": 1448,
+"unique_views": 552
 }
 },
 {
@@ -552,7 +552,7 @@
 ],
 "stats": {
 "unique_downloads": 131,
-"unique_views": 96
+"unique_views": 97
 }
 },
 {
@@ -566,7 +566,7 @@
 ],
 "stats": {
 "unique_downloads": 638,
-"unique_views": 172
+"unique_views": 177
 }
 },
 {
@@ -578,8 +578,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 533,
-"unique_views": 83
+"unique_downloads": 534,
+"unique_views": 86
 }
 },
 {
@@ -696,8 +696,8 @@
 "Zieminska, Kasia"
 ],
 "stats": {
-"unique_downloads": 12414,
-"unique_views": 9892
+"unique_downloads": 12429,
+"unique_views": 9983
 }
 },
 {
@@ -709,7 +709,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 594,
+"unique_downloads": 595,
 "unique_views": 88
 }
 },
@@ -726,7 +726,7 @@
 "Daigneault, Adam"
 ],
 "stats": {
-"unique_downloads": 996,
+"unique_downloads": 998,
 "unique_views": 499
 }
 },
@@ -740,7 +740,7 @@
 ],
 "stats": {
 "unique_downloads": 435,
-"unique_views": 69
+"unique_views": 70
 }
 },
 {
@@ -752,8 +752,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 4351,
-"unique_views": 376
+"unique_downloads": 4372,
+"unique_views": 378
 }
 },
 {
@@ -765,7 +765,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 251,
+"unique_downloads": 253,
 "unique_views": 146
 }
 },
@@ -805,7 +805,7 @@
 ],
 "stats": {
 "unique_downloads": 795,
-"unique_views": 206
+"unique_views": 207
 }
 },
 {
@@ -817,7 +817,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 757,
+"unique_downloads": 759,
 "unique_views": 59
 }
 },
@@ -831,7 +831,7 @@
 ],
 "stats": {
 "unique_downloads": 2178,
-"unique_views": 53
+"unique_views": 54
 }
 },
 {
@@ -869,7 +869,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 831,
+"unique_downloads": 833,
 "unique_views": 70
 }
 },
@@ -882,8 +882,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 2608,
-"unique_views": 58
+"unique_downloads": 2609,
+"unique_views": 59
 }
 },
 {
@@ -895,8 +895,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 697,
-"unique_views": 54
+"unique_downloads": 698,
+"unique_views": 56
 }
 },
 {
@@ -921,7 +921,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 789,
+"unique_downloads": 803,
 "unique_views": 70
 }
 },
@@ -935,7 +935,7 @@
 ],
 "stats": {
 "unique_downloads": 946,
-"unique_views": 60
+"unique_views": 61
 }
 },
 {
@@ -947,8 +947,8 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 748,
-"unique_views": 73
+"unique_downloads": 755,
+"unique_views": 74
 }
 },
 {
@@ -960,7 +960,7 @@
 "Weiskittel, Aaron R."
 ],
 "stats": {
-"unique_downloads": 1357,
+"unique_downloads": 1358,
 "unique_views": 64
 }
 },

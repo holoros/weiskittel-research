@@ -1,5 +1,5 @@
 {
-"date": "2026-12-14",
+"date": "2026-12-15",
 "weeks": [
 "2026-06-22",
 "2026-06-29",
@@ -54,7 +54,7 @@
 0,
 46,
 37,
-3
+10
 ],
 "repos": {
 "holoros/conversation-forest-value": 81,
@@ -68,6 +68,7 @@
 "holoros/fvs-adk": 5,
 "holoros/howland-agb-12method": 1,
 "holoros/maine-agb-yield-curves": 3,
+"holoros/me-statewide-standards": 7,
 "holoros/northern-forest-mpi": 33,
 "holoros/perseus-forest-intelligence": 5,
 "holoros/perseus-me-multimodel-replication": 9,
