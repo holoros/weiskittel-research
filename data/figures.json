@@ -1,5 +1,13 @@
 [
  {
+  "src": "assets/auto/0f19cb163b5c.jpg",
+  "date": "2026-12-20",
+  "caption": "Multispecies conifer sapwood taper, sapwood volume, and leaf area database and equations.",
+  "url": "https://doi.org/10.5281/zenodo.25492266",
+  "label": "Data record",
+  "key": "zenodo/25492266/00_sapwood-pipe-model_graphical_abstract.png"
+ },
+ {
   "src": "assets/auto/1e96aa6099b2.jpg",
   "date": "2026-12-14",
   "caption": "Acacia koa individual-tree growth and yield data and prediction functions (Hawaii, 1949-2025).",
@@ -30,14 +38,6 @@
   "url": "https://doi.org/10.5281/zenodo.24987759",
   "label": "Data record",
   "key": "zenodo/24987759/00_EastSI_graphical_abstract.png"
- },
- {
-  "src": "assets/auto/f22f317ca6c3.jpg",
-  "date": "2026-12-08",
-  "caption": "Cross-fitted 30 m site productivity map for the Acadian region.",
-  "url": "https://doi.org/10.5281/zenodo.24972642",
-  "label": "Data record",
-  "key": "zenodo/24972642/00_site1_xfit_site_index_graphical_abstract.png"
  },
  {
   "src": "assets/img/map_rd.jpg",

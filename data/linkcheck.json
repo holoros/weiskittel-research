@@ -1,15 +1,63 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-22",
  "checked": 441,
  "broken": [],
  "blocked_or_unverified": [
+  [
+   "https://crsf.umaine.edu/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/2026/06/29/umaine-forest-research-center-leads-call-to-modernize-national-forest-inventory/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/forest-climate-change-initiative/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/forest-research/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/home-2/crsf-research-initiatives/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/howland-research-forest/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/inspires/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/maine-forest/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/research-2/igs/",
+   503
+  ],
+  [
+   "https://crsf.umaine.edu/tools/",
+   503
+  ],
   [
    "https://downeast.com/land-wildlife/protecting-maine-forests-climate-change/",
    403
   ],
   [
+   "https://forest.umaine.edu/undergraduate-programs/forestry/",
+   503
+  ],
+  [
    "https://scholar.google.com/citations?user=e7z1aLEAAAAJ",
    403
+  ],
+  [
+   "https://umaine.edu/cfru/",
+   503
   ]
  ]
 }

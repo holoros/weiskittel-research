@@ -1,7 +1,6 @@
 {
-"date": "2026-12-15",
+"date": "2026-12-22",
 "weeks": [
-"2026-06-22",
 "2026-06-29",
 "2026-07-06",
 "2026-07-13",
@@ -26,10 +25,10 @@
 "2026-11-23",
 "2026-11-30",
 "2026-12-07",
-"2026-12-14"
+"2026-12-14",
+"2026-12-21"
 ],
 "counts": [
-67,
 123,
 46,
 24,
@@ -54,25 +53,30 @@
 0,
 46,
 37,
-10
+42,
+6
 ],
 "repos": {
 "holoros/conversation-forest-value": 81,
-"holoros/crowded-forests-dashboard": 63,
+"holoros/crowded-forests-dashboard": 65,
 "holoros/crsf-r-env": 4,
-"holoros/fire-carbon-dashboard": 2,
-"holoros/forest-change-dashboard": 5,
-"holoros/forest-netchange": 25,
-"holoros/forestCI": 6,
-"holoros/fvs-acd": 85,
+"holoros/fia-cem-maine": 3,
+"holoros/fire-carbon-dashboard": 8,
+"holoros/forest-change-dashboard": 7,
+"holoros/forest-netchange": 27,
+"holoros/forestCI": 3,
+"holoros/fvs-acd": 84,
 "holoros/fvs-adk": 5,
-"holoros/howland-agb-12method": 1,
+"holoros/howland-agb-12method": 3,
+"holoros/landis2HPC": 3,
+"holoros/lsog-ne": 2,
 "holoros/maine-agb-yield-curves": 3,
-"holoros/me-statewide-standards": 7,
-"holoros/northern-forest-mpi": 33,
+"holoros/me-statewide-standards": 12,
+"holoros/northern-forest-mpi": 39,
 "holoros/perseus-forest-intelligence": 5,
 "holoros/perseus-me-multimodel-replication": 9,
 "holoros/pubtrack": 28,
-"advanced-forestry-systems/fvs-modern": 70
+"advanced-forestry-systems/fvs-modern": 72,
+"advanced-forestry-systems/cspi-conus": 3
 }
 }
